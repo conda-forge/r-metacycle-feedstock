@@ -3,7 +3,7 @@
 
 package:
   name: r-metacycle
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c50aaedf83bb6adf98844b13598a52d7356c66cc43624f96a4ed5d9169076903
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
